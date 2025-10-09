@@ -1,0 +1,50 @@
+body {
+    background-color: rgb(252, 209, 93);
+    margin: 0;
+    min-height: 100vh;        /* tinggi penuh layar */
+    display: flex;
+    flex-direction: column;
+}
+
+.tombol {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 15px;
+    background-color: #ffac2e;
+}
+
+.tombol a {
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.tombol a:hover {
+    color: #007bff;
+}
+
+.qr {
+    flex: 1;                  /* isi ruang kosong */
+    display: flex;            /* aktifkan flexbox */
+    justify-content: center;  /* tengah horizontal */
+    align-items: center;      /* tengah vertikal */
+    margin: 0;
+    padding: 0;
+}
+
+.qr h2 {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+footer {
+    background-color: #ffac2e;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
